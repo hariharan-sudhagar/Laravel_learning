@@ -1,1 +1,1 @@
-<h1> Hello, welcome to myy laravel projectS
+<h1> Hello, welcome to my laravel projects</h1>
